@@ -1,2 +1,21 @@
-# dashborad-analise-devolucao
-Dashboad feito para realizar a análise de devoluções de produtos. O Objetivo era identificar padrões de devoluções, para então ser tomado decisões, como deixar de vender certos produtos para certas regiões.
+# Dashboard de Análise de Devoluções
+
+Projeto desenvolvido em Power BI para análise de devoluções em e-commerce.
+
+## Objetivos
+- Identificar padrões de devolução
+- Avaliar impacto financeiro
+- Comparar países e categorias
+- Analisar comportamento de clientes
+
+## Ferramentas
+- Power BI
+- Power Query
+- DAX
+- Modelagem de Dados
+
+## Indicadores analisados
+- Ticket médio
+- Faturamento
+- Margem estimada
+- Quantidade de devoluções
